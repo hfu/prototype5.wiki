@@ -19,8 +19,8 @@ prototype5 のタイルセット構成は非常に素直で、国土地理院ベ
 ## ソース e15 (z=15) https://vectortiles.xyz/zxy/e15/{z}/{x}/{y}
 - レイヤ [anno](https://github.com/gsi-cyberjapan/experimental_anno)
 - レイヤ [nrpt](https://github.com/gsi-cyberjapan/experimental_nrpt)
-- レイヤ [nnfpt](https://github.com/gsi-cyberjapan/experimental_nnfpt]
-- レイヤ [pfpt](https://github.com/gsi-cyberjapan/experimental_pfpt]
+- レイヤ [nnfpt](https://github.com/gsi-cyberjapan/experimental_nnfpt)
+- レイヤ [pfpt](https://github.com/gsi-cyberjapan/experimental_pfpt)
 
 ## ソース e16 (z=16) https://vectortiles.xyz/zxy/e16/{z}/{x}/{y}
 - レイヤ [rdcl](https://github.com/gsi-cyberjapan/experimental_rdcl)
