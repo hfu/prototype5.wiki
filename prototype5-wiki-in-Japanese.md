@@ -12,22 +12,22 @@ prototype5 を作成するにあたっては、UN Vector Tile Toolkit が使わ�
 # タイルセット構成
 prototype5 のタイルセット構成は非常に素直で、国土地理院ベクトルタイル提供実験で提供されているすべての属性を保持しています。以下、source と layer の関係を簡単に説明します。設計の詳細は[refuel wiki in Japanese の ベクトルタイル設計のページ](https://github.com/hfu/refuel/wiki/%E3%83%99%E3%82%AF%E3%83%88%E3%83%AB%E3%82%BF%E3%82%A4%E3%83%AB%E8%A8%AD%E8%A8%88)をご覧ください。
 
-## ソース e14 (z=14, 15, 16) https://vectortiles.xyz/zxy/e14/{z}/{x}/{y}
+## ソース e14 at vectortiles.xyz/zxy/e14/{z}/{x}/{y} (z=14, 15, 16)
 - レイヤ [landformclassification1](https://github.com/gsi-cyberjapan/experimental_landformclassification)
 - レイヤ [landformclassification2](https://github.com/gsi-cyberjapan/experimental_landformclassification)
 
-## ソース e15 (z=15) https://vectortiles.xyz/zxy/e15/{z}/{x}/{y}
+## ソース e15 at vectortiles.xyz/zxy/e15/{z}/{x}/{y} (z=15)
 - レイヤ [anno](https://github.com/gsi-cyberjapan/experimental_anno)
 - レイヤ [nrpt](https://github.com/gsi-cyberjapan/experimental_nrpt)
 - レイヤ [nnfpt](https://github.com/gsi-cyberjapan/experimental_nnfpt)
 - レイヤ [pfpt](https://github.com/gsi-cyberjapan/experimental_pfpt)
 
-## ソース e16 (z=16) https://vectortiles.xyz/zxy/e16/{z}/{x}/{y}
+## ソース e16 at vectortiles.xyz/zxy/e16/{z}/{x}/{y} (z=16)
 - レイヤ [rdcl](https://github.com/gsi-cyberjapan/experimental_rdcl)
 - レイヤ [railcl](https://github.com/gsi-cyberjapan/experimental_railcl)
 - レイヤ [rvrcl](https://github.com/gsi-cyberjapan/experimental_rvrcl)
 
-## ソース e18 (z=18) https://vectortiles.xyz/zxy/e18/{z}/{x}/{y}
+## ソース e18 at vectortiles.xyz/zxy/e18/{z}/{x}/{y} (z=18)
 - レイヤ [jhj](https://github.com/gsi-cyberjapan/experimental_jhj)
 - レイヤ [GCP](https://github.com/gsi-cyberjapan/experimental_fgd) （部分供用）
 - レイヤ [EvevPt](https://github.com/gsi-cyberjapan/experimental_fgd) （部分供用）
