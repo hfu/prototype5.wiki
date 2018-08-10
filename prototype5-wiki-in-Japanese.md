@@ -3,7 +3,7 @@ Welcome to the prototype5 wiki in Japanese.
 # 概要
 prototype5 は、[国土地理院ベクトルタイル提供実験](https://github.com/gsi-cyberjapan/vector-tile-experiment)で提供されている GeoJSON ベクトルタイルを、[refuel](https://github.com/hfu/refuel) を使って素朴に変換した[バイナリベクトルタイル](https://github.com/mapbox/vector-tile-spec)の[スタイル記述](https://github.com/hfu/prototype5/blob/master/style.json)及び[テストサイト](https://hfu.github.io/prototype5/)です。
 
-prototype5 を作成するにあたっては、UN Vector Tile Toolkit が使われています。
+prototype5 を作成するにあたっては、[UN Vector Tile Toolkit](https://github.com/hfu/osgeo-jp-moratuwa) が使われています。
 
 # 使い方
 1. [テストサイト](https://hfu.github.io/prototype5/)で地図をご覧ください。
