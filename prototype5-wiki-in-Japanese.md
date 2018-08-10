@@ -46,10 +46,10 @@ prototype5 のタイルセット構成は非常に素直で、国土地理院ベ
 - レイヤ [CommBdry](https://github.com/gsi-cyberjapan/experimental_fgd) 
 - レイヤ [AdmBdry](https://github.com/gsi-cyberjapan/experimental_fgd) 
 
-## ソース e18 at vectortiles.xyz/zxy/e18/{z}/{x}/{y} (z=18)
+## ソース dem5a at vectortiles.xyz/zxy/dem5a/{z}/{x}/{y} (z=18)（計画中）
 - レイヤ experimental_dem5a （計画中）
 
-## ソース e18 at vectortiles.xyz/zxy/e18/{z}/{x}/{y} (z=18)
+## ソース dem10b at vectortiles.xyz/zxy/dem10b/{z}/{x}/{y} (z=18)（計画中）
 - レイヤ experimental_dem10b （計画中）
 
 # 認識されている課題
