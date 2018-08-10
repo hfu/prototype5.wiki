@@ -29,27 +29,31 @@ prototype5 のタイルセット構成は非常に素直で、国土地理院ベ
 
 ## ソース e18 at vectortiles.xyz/zxy/e18/{z}/{x}/{y} (z=18)
 - レイヤ [jhj](https://github.com/gsi-cyberjapan/experimental_jhj)
-- レイヤ [GCP](https://github.com/gsi-cyberjapan/experimental_fgd) （部分供用）
-- レイヤ [EvevPt](https://github.com/gsi-cyberjapan/experimental_fgd) （部分供用）
-- レイヤ [SBAPt](https://github.com/gsi-cyberjapan/experimental_fgd) （部分供用）
-- レイヤ [CommPt](https://github.com/gsi-cyberjapan/experimental_fgd) （部分供用）
-- レイヤ [AdmPt](https://github.com/gsi-cyberjapan/experimental_fgd) （部分供用）
-- レイヤ [Cstline](https://github.com/gsi-cyberjapan/experimental_fgd) （部分供用）
-- レイヤ [Cntr](https://github.com/gsi-cyberjapan/experimental_fgd) （部分供用）
-- レイヤ [WStrL](https://github.com/gsi-cyberjapan/experimental_fgd) （部分供用）
-- レイヤ [WL](https://github.com/gsi-cyberjapan/experimental_fgd) （部分供用）
-- レイヤ [RdEdg](https://github.com/gsi-cyberjapan/experimental_fgd) （部分供用）
-- レイヤ [RdCompt](https://github.com/gsi-cyberjapan/experimental_fgd) （部分供用）
-- レイヤ [RailCL](https://github.com/gsi-cyberjapan/experimental_fgd) （部分供用）
-- レイヤ [BldL](https://github.com/gsi-cyberjapan/experimental_fgd) （部分供用）
-- レイヤ [SBBdry](https://github.com/gsi-cyberjapan/experimental_fgd) （部分供用）
-- レイヤ [CommBdry](https://github.com/gsi-cyberjapan/experimental_fgd) （部分供用）
-- レイヤ [AdmBdry](https://github.com/gsi-cyberjapan/experimental_fgd) （部分供用）
+- レイヤ [GCP](https://github.com/gsi-cyberjapan/experimental_fgd) 
+- レイヤ [EvevPt](https://github.com/gsi-cyberjapan/experimental_fgd) 
+- レイヤ [SBAPt](https://github.com/gsi-cyberjapan/experimental_fgd) 
+- レイヤ [CommPt](https://github.com/gsi-cyberjapan/experimental_fgd) 
+- レイヤ [AdmPt](https://github.com/gsi-cyberjapan/experimental_fgd)
+- レイヤ [Cstline](https://github.com/gsi-cyberjapan/experimental_fgd) 
+- レイヤ [Cntr](https://github.com/gsi-cyberjapan/experimental_fgd) 
+- レイヤ [WStrL](https://github.com/gsi-cyberjapan/experimental_fgd) 
+- レイヤ [WL](https://github.com/gsi-cyberjapan/experimental_fgd) 
+- レイヤ [RdEdg](https://github.com/gsi-cyberjapan/experimental_fgd)
+- レイヤ [RdCompt](https://github.com/gsi-cyberjapan/experimental_fgd) 
+- レイヤ [RailCL](https://github.com/gsi-cyberjapan/experimental_fgd) 
+- レイヤ [BldL](https://github.com/gsi-cyberjapan/experimental_fgd)
+- レイヤ [SBBdry](https://github.com/gsi-cyberjapan/experimental_fgd) 
+- レイヤ [CommBdry](https://github.com/gsi-cyberjapan/experimental_fgd) 
+- レイヤ [AdmBdry](https://github.com/gsi-cyberjapan/experimental_fgd) 
+
+## ソース e18 at vectortiles.xyz/zxy/e18/{z}/{x}/{y} (z=18)
 - レイヤ experimental_dem5a （計画中）
+
+## ソース e18 at vectortiles.xyz/zxy/e18/{z}/{x}/{y} (z=18)
 - レイヤ experimental_dem10b （計画中）
 
 # 認識されている課題
-- experimental_fgd の変換はまだ未完了です。現在のところ、西から[岡山あたりまで](https://hfu.github.io/prototype5/#19.44/34.6486831/134.0483587)は experimental_fgd データが入っています。現在、全国分を反映する予定で変換を続けています。
-- experimental_dem5a 及び experimental_dem10b の変換はまだ未着手で、具体的な作業の予定は立てていません。 
+- （experimental_fgd の変換は完了しました。）
+- experimental_dem5a 及び experimental_dem10b の変換は進捗中です。 
 - [スタイル記述](https://github.com/hfu/prototype5/blob/master/style.json)は大いに改善の余地があります。可能な範囲で多少の改善を試みますが、質の高いスタイルの開発は私のプロジェクトの範囲外であることもあり、私が直接行う作業としては優先度が低いです。一点だけ、[[縦書きに関する基本的な考察]]をしています。
 - experimental_fgd のレイヤは、基盤地図情報のすべてのレイヤを網羅しておらず、面のレイヤ群がありません。
